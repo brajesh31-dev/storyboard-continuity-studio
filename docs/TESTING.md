@@ -1,0 +1,4 @@
+# Verification
+The independent half-second token oracle enumerates 4 sequences×24 permutations×4 selected durations×8 values=3072 states. It verifies each cumulative start/end, total, every half-second shot choice and elapsed, exact end selection, normalization and history.
+Actual hosted browser loads every original archive frame and canonical page, checks live SVG bar x, width, start/end metadata, fill, playhead line position, selected frame ID and loaded original SVG, exact boundary and terminal receipts, draft reorder/duration editing, keyboard/touch Apply, Undo clamping, Reset, archive preset, 404, no errors and document overflow across 320/390/768/1440 in both motion preferences.
+Pinned Pages requires Node and Chromium before deployment, CodeQL scans JavaScript and Actions using full extractor opt-in. Exact actual final success must be observed.
