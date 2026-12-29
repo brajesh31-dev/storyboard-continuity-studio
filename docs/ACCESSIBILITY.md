@@ -1,0 +1,3 @@
+# Accessibility
+Pages have semantic header/nav/main/footer, unique H1 and keyboard-visible skip link. Native select, number, range and buttons retain platform semantics. Draft changes use a status region, while numeric timing and shot labels remain explicit text. Original static frame has dynamic descriptive alt text; timing table includes caption and column headers. The SVG timeline has an accessible name and exact text receipt.
+Comparative sections and contact sheets stack at narrow widths, and reduced-motion disables smooth scrolling. The playhead never runs automatically. Actual browser fixtures exercise native keyboard and touch-capable contexts across four widths and both motion preferences. Not comprehensive accessibility conformance.
