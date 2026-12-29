@@ -1,0 +1,2 @@
+# Security
+The app uses allowlisted sequence and shot IDs, bounded durations and clamped scrub positions. SVG elements and numeric attributes are created with namespace DOM APIs, text is rendered via textContent. Frame paths derive from normalized identifiers only. There are no collection forms, storage, accounts, secrets or external runtime requests. Report reproducible issues privately if possible or a minimal issue without personal information, including commit/browser/synthetic sequence. Pinned tooling and scoped deployment permissions used. No exhaustive security claim.
