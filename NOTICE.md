@@ -1,0 +1,2 @@
+# Original work and limits
+Storyboard Continuity Studio is fictional. All static SVG frames, artwork, source and editorial copy were independently authored. The official Framer Stellan listing informed broad cinematic hierarchy only; no proprietary template, assets, code, text, fonts or footage copied. No real clients, production, videos, audio, transactions, license grant, release or package publication.
