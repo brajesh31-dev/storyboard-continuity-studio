@@ -43,7 +43,11 @@ npm install --no-save --no-package-lock --ignore-scripts --no-audit --no-fund pl
 CHROMIUM_PATH=/path/to/chrome npm run test:browser
 ```
 
-Hosted browser checks actual bar positions and widths, playhead and selected original frame, native reorder/duration, draft/apply/undo/reset, keyboard/touch, archive, original artwork, canonical routes, 404 and document overflow/errors at four widths and both motion preferences. Pages deploys only after tests and CodeQL scans JavaScript/Actions. Exact final hosted results must be observed.
+Hosted browser checks actual bar positions and widths, playhead and selected original frame, native reorder/duration, draft/apply/undo/reset, keyboard/touch, archive, original artwork, canonical routes, 404 and document overflow/errors at four widths and both motion preferences. Pages deploys only after tests and CodeQL scans JavaScript/Actions. The initial hosted results are recorded below.
 
 ## Provenance
 The public official Framer [Stellan](https://www.framer.com/marketplace/templates/stellan/) listing informed broad cinematic editorial portfolio hierarchy only. All16 frames, cover, mark, layout, text and code are original. No copied film footage, photography, Framer source, fonts, audio, real clients, transactions, licensing grant, release or package distribution.
+
+## Verified deployment — 29 December 2026
+
+Exact initial source commit `7963c6a25cb49ec3449bd5a86d5e697dfb845bee` passed [Pages verification and deployment](https://github.com/brajesh31-dev/storyboard-continuity-studio/actions/runs/52534846111) and [CodeQL](https://github.com/brajesh31-dev/storyboard-continuity-studio/actions/runs/52534846260). A separate prefix-sum oracle verified 3,072 states, 89,472 half-second scrub selections and 768 adjacent moves, totaling 99,456 comparisons. Actual Dawn timeline initially showed 12 seconds and four exact proportional SVG bars. At t=3 the still changed to Drift with elapsed zero. Reordering Rest and setting its duration to eight changed only draft settings until Apply, then total became 17 and Rest occupied [7,15). At terminal t=17 Turn remained selected at elapsed two; Undo clamped to 12 with Rest elapsed three. Reset restored zero. All sixteen original archive frames loaded; Afterlight preset changes were verified. See [test evidence](docs/TESTING.md).
