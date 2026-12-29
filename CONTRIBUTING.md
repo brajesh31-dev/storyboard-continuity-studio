@@ -1,0 +1,2 @@
+# Contributing
+Keep sequences fictional, original and static. Do not import footage, real people, media, music, client materials, copied assets or production claims. Timing changes must update the independent token oracle and actual browser SVG bar and frame selection assertions. Preserve accessible native controls and exact text timing. Run deterministic and hosted-style tests before proposing changes. No release or license authority implied.
